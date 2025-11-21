@@ -1,0 +1,14 @@
+# Bỏ qua thư mục ảo python
+venv/
+env/
+__pycache__/
+
+# Bỏ qua file chứa key bảo mật (CỰC KỲ QUAN TRỌNG)
+.env
+
+# Bỏ qua file cài đặt của VS Code
+.vscode/
+
+# Bỏ qua file tạm của hệ thống
+*.log
+*.tmp
